@@ -1,0 +1,22 @@
+{
+  "broker": {
+    "leverage": 20,
+    "contract_size": 1,
+    "pip_size": "0.1",
+    "lot_step": "0.1",
+    "min_lot": "0.1",
+    "stop_out": 50,
+    "daily_financing": "0.20"
+  },
+  "scenario": {
+    "balance": 10000,
+    "decline": 19,
+    "stress_decline": 25,
+    "orders": 5,
+    "curvature": "2.7",
+    "multiplier": "1.2",
+    "min_margin_level": 200,
+    "days_between_fills": 1,
+    "stress_days": 10
+  }
+}
